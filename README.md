@@ -44,7 +44,8 @@ API_Testing/
 ├── pytest.ini            # Pytest configuration
 ├── tests/                # Test directory
 │   ├── __init__.py
-│   └── test_api_examples.py  # Sample API tests
+│   ├── test_api_examples.py  # Sample API tests
+│   └── test_framework.py     # Framework validation tests
 └── README.md             # This file
 ```
 

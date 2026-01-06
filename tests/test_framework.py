@@ -44,7 +44,8 @@ class TestFrameworkSetup:
 
 
 class TestPytestFeatures:
-    """Tests to verify pytest features are working"""
+    """Tests to verify pytest features are working including assertions, 
+    string operations, list operations, and dictionary operations"""
     
     def test_assertions(self):
         """Test basic assertions"""
